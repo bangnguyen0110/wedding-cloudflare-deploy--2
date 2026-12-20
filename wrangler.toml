@@ -1,0 +1,10 @@
+name = "thiep-cuoi-sang-trong"
+compatibility_date = "2026-01-01"
+pages_build_output_dir = "public"
+
+[[kv_namespaces]]
+binding = "WEDDING_KV"
+id = "THAY_BANG_KV_NAMESPACE_ID_CUA_BAN"
+
+[vars]
+ADMIN_PASS = "admin123"
