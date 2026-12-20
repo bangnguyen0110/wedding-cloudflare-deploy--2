@@ -1,14 +1,1 @@
-{
-  "name": "wedding-cloudflare-deploy",
-  "version": "1.0.0",
-  "private": true,
-  "description": "Landing page thiệp cưới sang trọng chạy trên Cloudflare Pages",
-  "scripts": {
-    "dev": "wrangler pages dev public --port 8788",
-    "start": "wrangler pages dev public --port 8788",
-    "deploy": "wrangler pages deploy public"
-  },
-  "devDependencies": {
-    "wrangler": "^3.99.0"
-  }
-}
+{ "name": "wedding-cloudflare-deploy-2", "version": "1.0.0", "private": true, "description": "Landing page thiệp cưới sang trọng chạy trên Cloudflare Workers", "scripts": { "dev": "wrangler dev --port 8788", "start": "wrangler dev --port 8788", "deploy": "wrangler deploy" }, "devDependencies": { "wrangler": "^3.99.0" } }
